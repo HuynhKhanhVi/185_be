@@ -1,0 +1,97 @@
+.banner-page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.banner-page-list {
+    width: 100%;
+}
+
+.banner-page-list-header-row-column {
+    text-align: left;
+    color: #ffffff;
+    font-size: 1rem;
+    padding: 0.5rem;
+    background-color: #fdcb6e;
+}
+
+.banner-page-list-header-row .banner-page-list-header-row-column:nth-child(1) {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.banner-page-list-header-row .banner-page-list-header-row-column:nth-last-child(1) {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.banner-page-list-body-row-column {
+    padding: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    color: #000000;
+    font-size: 1rem;
+}
+
+.banner-page-list-body-row-column-thumbnail {
+    width: 200px;
+}
+
+.banner-page-list-body-row-column-isshow {
+    color: #fdcb6e;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.banner-page-pagination {
+    margin-top: 0.5rem;
+}
+
+.banner-page-pagination-list {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-page-pagination-list-item-previous,
+.banner-page-pagination-list-item-next,
+.banner-page-pagination-list-item-link {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+    color: #000000;
+    margin: 0 0.1rem;
+    border-radius: 5px;
+}
+
+.banner-page-list-body-row-column-edit {
+    color: #fdcb6e;
+}
+
+.banner-page-list-body-row-column-delete {
+    margin-left: 0.5rem;
+    color: #d63031;
+}
+
+.banner-page-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.banner-page-header-add {
+    padding: 0.5rem;
+    background-color: #fdcb6e;
+    font-size: 1rem;
+    color: #ffffff;
+    border-radius: 5px;
+    width: 100px;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}

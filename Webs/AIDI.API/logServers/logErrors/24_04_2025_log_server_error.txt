@@ -1,0 +1,372 @@
+14:22:41 24/04/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 195
+14:22:44 24/04/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 195
+14:23:23 24/04/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147
+14:24:31 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:b60137a4-c994-4375-a0ba-885e71a9c6af
+Error Number:217,State:1,Class:16
+14:24:32 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:b60137a4-c994-4375-a0ba-885e71a9c6af
+Error Number:217,State:1,Class:16
+14:28:45 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+14:28:46 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+14:28:52 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+14:28:53 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+14:29:32 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+14:29:33 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+14:30:17 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+14:30:18 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:2df9b03e-bb2d-42ec-8eb9-70af55605cdf
+Error Number:217,State:1,Class:16
+15:07:51 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:d2c0d0bc-265f-4db7-8f09-6e73b415994b
+Error Number:217,State:1,Class:16
+15:07:51 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:d2c0d0bc-265f-4db7-8f09-6e73b415994b
+Error Number:217,State:1,Class:16
+15:07:52 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:d2c0d0bc-265f-4db7-8f09-6e73b415994b
+Error Number:217,State:1,Class:16
+15:07:53 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:d2c0d0bc-265f-4db7-8f09-6e73b415994b
+Error Number:217,State:1,Class:16
+16:11:34 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16
+16:11:35 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16
+16:11:42 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16
+16:11:42 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16
+16:11:43 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16
+16:11:43 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16
+16:11:43 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16
+16:11:44 24/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:21093e9e-4330-48a6-bf4c-88d0083e0c43
+Error Number:217,State:1,Class:16

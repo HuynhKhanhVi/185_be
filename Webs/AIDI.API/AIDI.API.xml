@@ -1,0 +1,761 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AIDI.API</name>
+    </assembly>
+    <members>
+        <member name="M:AIDI.API.Controllers.ActionInFunctions.ActionInFunctionController.GetForScreenRole">
+            <summary>
+            Lấy danh sách chức năng theo màn hình - Màn hình Phân quyền
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.ActionInFunctions.ActionInFunctionController.GetList">
+            <summary>
+            Lấy danh sách chức năng theo màn hình
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Actions.ActionController.GetList">
+            <summary>
+            Lấy danh sách chức năng
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Assets.AssetController.GetList(System.Int32,System.Int32,System.String)">
+            <summary>
+            Lấy danh sách tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Assets.AssetController.GetDetail(System.String)">
+            <summary>
+            Lấy chi tiết tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Assets.AssetController.Create(AIDI.JS.Staffs.StaffCreateJs)">
+            <summary>
+            Tạo tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Assets.AssetController.Update(AIDI.JS.Staffs.StaffUpdateJs)">
+            <summary>
+            Sửa tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Assets.AssetController.Delete(System.String)">
+            <summary>
+            Xóa tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Auths.AuthController.SignIn(AIDI.JS.Auths.SignInJS)">
+            <summary>
+            Dùng để đăng nhập trên CMS
+            </summary>
+            <param name="signInJS"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.GetList(System.Int32,System.Int32,System.String)">
+            <summary>
+            Yêu cầu mượn
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.Request(AIDI.JS.Borrows.BorrowRequestJS)">
+            <summary>
+            Yêu cầu mượn
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.Detail(System.String)">
+            <summary>
+            Lấy chi tiết 
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.ApproveBorrow(AIDI.JS.Borrows.BorrowApproveJS)">
+            <summary>
+            Duyệt cho mượn
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.RefuseBorrow(AIDI.JS.Borrows.BorrowRefuseJS)">
+            <summary>
+            Từ chối cho mượn
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.Pay(AIDI.JS.Borrows.BorrowPayJS)">
+            <summary>
+            Trả tài sản
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.ApprovePay(AIDI.JS.Borrows.BorrowApprovePayJS)">
+            <summary>
+            Duyệt trả
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.BorrowController.RefusePay(AIDI.JS.Borrows.BorrowRefusePayJS)">
+            <summary>
+            Từ chối cho trả
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Delete(AIDI.JS.Calendars.CalendarActionJS)">
+            <summary>
+            Xóa lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Accept(AIDI.JS.Calendars.CalendarActionJS)">
+            <summary>
+            Chấp nhận tham gia
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Refuse(AIDI.JS.Calendars.RefuseCalendarJS)">
+            <summary>
+            Từ chối tham gia
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.UndoCancel(AIDI.JS.Calendars.CalendarActionJS)">
+            <summary>
+            Hoàn tác hủy lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Cancel(AIDI.JS.Calendars.CancelCalendarJS)">
+            <summary>
+            Hủy sự kiện
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Lock(AIDI.JS.Calendars.CalendarActionJS)">
+            <summary>
+            Khóa sự kiện
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.ChangeEventTime(AIDI.JS.Calendars.UpdateTimeEventCalendarJS)">
+            <summary>
+            Thay đổi thời gian tham gia
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Detail(System.String)">
+            <summary>
+            Lấy chi tiết lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Create(AIDI.JS.Calendars.CreateCalendarJS)">
+            <summary>
+            Tạo lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.Update(AIDI.JS.Calendars.UpdateCalendarJS)">
+            <summary>
+            Sửa lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.GetListCalendarDay(System.Int32,System.Int32,System.String)">
+            <summary>
+            Lấy lịch ngày
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.GetCalendarMonth(System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Lấy lịch tháng
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarController.GetCalendarWeek(System.Int32,System.Int32,System.String,System.String)">
+            <summary>
+            Lấy lịch tuần
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.Delete(AIDI.JS.Calendars.CalendarActionJS)">
+            <summary>
+            Xóa lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.Cancel(AIDI.JS.Calendars.CancelCalendarJS)">
+            <summary>
+            Hủy sự kiện
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.UndoCancel(AIDI.JS.Calendars.CalendarActionJS)">
+            <summary>
+            Hoàn tác hủy lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.ChangeEventTime(AIDI.JS.Calendars.UpdateTimeEventCalendarJS)">
+            <summary>
+            Thay đổi thời gian tham gia
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.Detail(System.String)">
+            <summary>
+            Lấy chi tiết lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.Create(AIDI.JS.Calendars.CreateCalendarV2JS)">
+            <summary>
+            Tạo lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.Update(AIDI.JS.Calendars.UpdateCalendarV2JS)">
+            <summary>
+            Sửa lịch
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.Lock(AIDI.JS.Calendars.CalendarActionJS)">
+            <summary>
+            Khóa sự kiện
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.GetListCalendarDay(System.Int32,System.Int32,System.String)">
+            <summary>
+            Lấy lịch ngày
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.GetCalendarMonth(System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Lấy lịch tháng
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Calendars.CalendarV2Controller.GetCalendarWeek(System.Int32,System.Int32,System.String,System.String)">
+            <summary>
+            Lấy lịch tuần
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.DepartmentController.GetListDropdown">
+            <summary>
+            Lấy danh sách phòng ban dropdown
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.DepartmentController.GetListDropdownByCurrentRole">
+            <summary>
+            Lấy danh sách phòng ban dropdown
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.DepartmentController.GetList">
+            <summary>
+            Lấy danh sách phòng ban
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Departments.DepartmentController.GetListDropdown_FilterFolder">
+            <summary>
+            Lấy danh sách phòng ban để hiển thị bộ lọc thư mục
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Districts.DistrictController.GetListByProvince(System.String)">
+            <summary>
+            Lấy danh sách quận/huyện theo quận/huyện
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Districts.FieldController.GetListDropdown">
+            <summary>
+            Lấy danh sách lĩnh vực dropdown
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Districts.FieldController.GetList">
+            <summary>
+            Lấy danh sách lĩnh vực
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.DocumentController.Create(AIDI.JS.Documents.CreateInternalDocumentsJS)">
+            <summary>
+            Tạo vă bản nội bộ
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.GetList(AIDI.Model.Databases.Tasks.TaskLoad)">
+            <summary>
+            Lấy danh sách công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.Detail(System.String,System.Boolean)">
+            <summary>
+            Lấy chi tiết công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.Create(AIDI.JS.Tasks.CreateTaskJS)">
+            <summary>
+            Tạo công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.Update(AIDI.JS.Tasks.UpdateTaskJS)">
+            <summary>
+            Sửa công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.Abort(System.String)">
+            <summary>
+            Hủy công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.Suspended(System.String)">
+            <summary>
+            Tạm ngừng công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.Revoke(System.String)">
+            <summary>
+            Thu hồi công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.Delete(System.String)">
+            <summary>
+            Xóa công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.AssignTask(System.String)">
+            <summary>
+            Giao việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.AcceptTask(System.String)">
+            <summary>
+            Nhận công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.ExtendTask(AIDI.JS.Tasks.CreateTaskExtendJS)">
+            <summary>
+            Xin gia hạn
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.ConfirmExtendTask(AIDI.JS.Tasks.ConfirmTaskExtentJS)">
+            <summary>
+            Duyệt gia hạn
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.SeekApproval(AIDI.JS.Tasks.CreateTaskResult)">
+            <summary>
+            Xin duyệt công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.ConfirmTask(AIDI.JS.Tasks.ConfirmTask)">
+            <summary>
+            Duyệt công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.ChatTask(AIDI.JS.Tasks.TaskChatJS)">
+            <summary>
+            Chat công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskController.SeenTaskChat(System.String)">
+            <summary>
+            Xem chat công việc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskExtendController.GetList(System.String,System.Boolean)">
+            <summary>
+            Lấy danh sách xin gia hạn
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Tasks.TaskWorkController.ConfirmTask(AIDI.JS.Tasks.ConfirmTaskWork)">
+            <summary>
+            Duyệt công việc con
+            </summary>
+        </member>
+        <member name="T:AIDI.API.Controllers.Emails.EmailsController">
+            <summary>
+            Controller for handling email-related operations.
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Emails.EmailsController.#ctor(Microsoft.AspNetCore.Http.IHttpContextAccessor,AIDI.Core.Services.Emails.IEmailsService,AIDI.Dapper.Interfaces.ICore2Context,AIDI.Core.Services.Users.IUserService,Microsoft.AspNetCore.Hosting.IWebHostEnvironment,AIDI.Core.CloudCDNs.ICloudCDNUploadQueueService,AIDI.Core.Services.Folders.IFileService,AIDI.Core.Services.Folders.IFileDataService,AIDI.Core.Logs.LogActions.ILogActionService)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AIDI.API.Controllers.Emails.EmailsController"/> class.
+            </summary>
+            <param name="accessor">The HTTP context accessor.</param>
+            <param name="iCore2Context">The database context.</param>
+            <param name="iUserService"></param>
+        </member>
+        <member name="M:AIDI.API.Controllers.Emails.EmailsController.AddEmailSignatures(AIDI.JS.Emails.CreateSignatureJS)">
+            <summary>
+            Adds email signatures.
+            </summary>
+            <param name="createSignatureJS">The email signature model.</param>
+            <returns>An IActionResult indicating the result of the operation.</returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Emails.EmailsController.DeleteEmailSignatureDelete(System.String)">
+            <summary>
+            Deletes an email signature.
+            </summary>
+            <param name="signatureId">The ID of the signature to delete.</param>
+            <returns>An IActionResult indicating the result of the operation.</returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.EvaluationCrierias.EvaluationCriteriasController.EvaluationCriteriasDropdown">
+            <summary>
+            options tiêu chí
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.EvaluationCrierias.EvaluationCriteriasController.ListEvaluationCriterias">
+            <summary>
+            Danh sách tiêu chí
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.EvaluationCrierias.EvaluationCriteriasController.ChangeStatus(AIDI.JS.EvaluationCriterias.EvaluationCriteriasChangeStatusJS)">
+            <summary>
+            Thay đổi trạng thái
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Share(AIDI.JS.Files.ShareFileJS)">
+            <summary>
+            Chia sẻ tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Download(System.String)">
+            <summary>
+            Download tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Detail(System.String)">
+            <summary>
+            Lấy chi tiết tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Rename(AIDI.JS.Files.RenameFileJS)">
+            <summary>
+            Đổi tên tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Pin(AIDI.JS.Files.PinFileJS)">
+            <summary>
+            Pin tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Copy(AIDI.JS.Files.CopyFileJS)">
+            <summary>
+            Nhân bản tệp tin
+            </summary>
+            <param name="copyFileJS"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.AddFileToShareFolder(AIDI.JS.Files.AddFileToShareFolderJS)">
+            <summary>
+            Thêm tệp tin vào thư mục chia s
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Create(AIDI.JS.Files.CreateFileJS)">
+            <summary>
+            Tạo tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Update(AIDI.JS.Files.UpdateFileJS)">
+            <summary>
+            Sửa tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Upload(AIDI.JS.Files.CreateUploadFileJS)">
+            <summary>
+            Tải tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Transfer(AIDI.JS.Files.TransferFileJS)">
+            <summary>
+            Di chuyển tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.GetListTrash(System.Int32,System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            Lấy danh sách tệp tin thùng rác
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.GetList(System.String,System.Int32,System.Int32,System.String,System.Nullable{System.Int32})">
+            <summary>
+            Lấy danh sách tệp tin của folder
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Restore(AIDI.JS.Files.RestoreFileJS)">
+            <summary>
+            Khôi phục tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FileController.Delete(AIDI.JS.Files.DeleteFileJS)">
+            <summary>
+            Xóa tệp tin từ thùng rác
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.GetFolderCount">
+            <summary>
+            Lấy số lượng thư mục từng loại
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.GetListDropdownShare(System.Int32,System.String)">
+            <summary>
+            Lấy danh sách thư mục chia sẻ của mình dropdown
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Pin(AIDI.JS.Folders.PinFolderJS)">
+            <summary>
+            Ghim folder
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.GetListDropdownNoShare(System.Int32,System.String)">
+            <summary>
+            Lấy danh sách folder dropdown no share
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.CheckPassword(AIDI.JS.Folders.CheckPasswordFolderJS)">
+            <summary>
+            Kiểm tra xem có đúng mật khẩu để truy cập được folder hay không
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.CheckNeedPassword(System.String)">
+            <summary>
+            Kiểm tra xem folder có cần nhập mật khẩu hay không
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Check(System.String)">
+            <summary>
+            Kiểm tra folder có hợp lệ
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.GetList(AIDI.JS.Folders.GetListFolderJS)">
+            <summary>
+            Lấy danh sách folder
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Trash(AIDI.JS.Folders.TrashFolderJS)">
+            <summary>
+            Chuyển thư mục hoặc tệp tin vào thùng rác
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Delete(AIDI.JS.Folders.DeleteFolderJS)">
+            <summary>
+            Xóa hẳn thư mục hoặc tệp tin
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Create(AIDI.JS.Folders.CraeteFolderJS)">
+            <summary>
+            Tạo folder
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Update(AIDI.JS.Folders.UpdateFolderJS)">
+            <summary>
+            Sửa folder
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Rename(AIDI.JS.Folders.RenameFolderJS)">
+            <summary>
+            Đổi tên folder
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Transfer(AIDI.JS.Folders.TransferFolderJS)">
+            <summary>
+            Di chuyển thư mục
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.Detail(System.String)">
+            <summary>
+            Lấy chi tiết thư mục
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.FolderController.GetStuctureDownloadMulti(AIDI.JS.Folders.GetStructureDownloadMultiJS)">
+            <summary>
+            Lấy cấu trúc download multi
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Wards.WardController.GetListByDistrict(System.String)">
+            <summary>
+            Lấy danh sách quận/huyện theo phường/xã
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Functions.FunctionController.GetList">
+            <summary>
+            Lấy danh sách màn hình
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.GetList(System.Int32,System.Int32)">
+            <summary>
+            Lấy danh sách di tích
+            </summary>
+            <param name="page"></param>
+            <param name="pageSize"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.Get(System.String)">
+            <summary>
+            Lấy chi tiết di tích
+            </summary>
+            <param name="page"></param>
+            <param name="pageSize"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.Create(AIDI.JS.Monuments.MonumentCreateJS)">
+            <summary>
+            Tạo lập hồ sơ di tích
+            </summary>
+            <param name="monumentCreateJS"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.Update(AIDI.JS.Monuments.MonumentUpdateJS)">
+            <summary>
+            Cập nhật hồ sơ di tích
+            </summary>
+            <param name="monumentUpdateJS"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.Delete(System.String)">
+            <summary>
+            Xóa hồ sơ di tích
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.Verify(System.String)">
+            <summary>
+            Duyệt hồ sơ di tích
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.Refuse(System.String)">
+            <summary>
+            Không duyệt hồ sơ di tích
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Monuments.MonumentController.Request(System.String)">
+            <summary>
+            Yêu cầu duyệt hồ sơ di tích
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.OrganizationController.GetList">
+            <summary>
+            Lấy danh sách tổ chức
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Provinces.ProvinceController.GetList">
+            <summary>
+            Lấy danh sách tỉnh/thành
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.RankingAwardTitles.RankingAwardTitlesController.Create(AIDI.JS.RankingAwardTitles.CreateRankingAwardTitlesJS)">
+            <summary>
+            Tạo danh hiệu xếp hạng
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.RankingAwardTitles.RankingAwardTitlesController.Update(AIDI.JS.RankingAwardTitles.UpdateRankingAwardTitlesJS)">
+            <summary>
+            Sửa danh hiệu xếp hạng
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.RankingAwardTitles.RankingAwardTitlesController.Detail(System.String)">
+            <summary>
+            Chi tiết danh hiệu
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.RankingAwardTitles.RankingAwardTitlesController.GetList(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            Danh sách danh hiệu
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.RankingAwardTitles.RankingAwardTitlesController.Delete(System.String)">
+            <summary>
+            Xóa danh hiệu
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.RankingAwardTitles.RankingAwardTitlesController.ChangeStatus(System.String)">
+            <summary>
+            Thay đổi trạng thái danh hiệu
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Roles.RoleController.GetList">
+            <summary>
+            Lấy danh sách nhóm quyền
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.SendCodes.SendCodeController.SendCodeGmailDeleteFolder(System.String)">
+            <summary>
+            Gửi code gmail xóa Folder
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.GetList">
+            <summary>
+            Lấy toàn bộ notification settings
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.GetByKey(System.String)">
+            <summary>
+            Lấy 1 notification setting theo key
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.GetSettingsByMutipleKey(System.String[])">
+            <summary>
+            Lấy nhiều setting cùng lúc
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.Update(System.Collections.Generic.List{AIDI.Model.Databases.Settings.SettingsNotification})">
+            <summary>
+            Cập nhật hoặc thêm mới notification settings
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.GetSettingsByContentType(System.String[])">
+            <summary>
+            Lấy danh sách setting theo nội dung loại
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.ChangeStatus(System.String)">
+            <summary>
+            Thay đổi trạng thái
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.ChangeValue(System.String,System.String)">
+            <summary>
+            Thay đổi giá trị
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Settings.SettingNotificationController.UpdateValue(System.Collections.Generic.List{AIDI.JS.Settings.UpdateValueSettingJS})">
+            <summary>
+            Thay đổi nhiều giá trị
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Staffs.StaffController.GetListDropdown_FilterFolder">
+            <summary>
+            Lấy danh sách người dùng để hiển thị bộ lọc thư mục
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Staffs.StaffController.Update(AIDI.JS.Staffs.StaffUpdateJs)">
+            <summary>
+            Sửa tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Staffs.StaffController.GetDetail(System.String,System.Boolean)">
+            <summary>
+            Lấy chi tiết tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Staffs.StaffController.GetList(System.Int32,System.Int32,System.String)">
+            <summary>
+            Lấy danh sách tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Staffs.StaffController.Delete(System.String)">
+            <summary>
+            Xóa tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Staffs.StaffController.Create(AIDI.JS.Staffs.StaffCreateJs)">
+            <summary>
+            Tạo tài khoản/nhân viên
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.StorageFrames.StorageFramesController.GetList(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Danh sách lưu trữ khung avatar
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Users.UserController.GetListDropdown">
+            <summary>
+            Lấy danh sách tài khoản dropdown
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Users.UserController.GetListDropdownByDepartment(System.String)">
+            <summary>
+            Lấy danh sách tài khoản dropdown theo phong ban
+            </summary>
+        </member>
+        <member name="M:AIDI.API.Controllers.Users.UserController.ChangePassword(AIDI.JS.Users.ChangePasswordJS)">
+            <summary>
+            Thay đổi mật khẩu tài khoản
+            </summary>
+            <param name="changePasswordJS"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.API.Controllers.Users.UserController.UpdateInfo(AIDI.JS.Users.UpdateInfoJS)">
+            <summary>
+            Cập nhật thông tin tài khoản
+            </summary>
+            <param name="updateInfoJS"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

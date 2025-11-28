@@ -1,0 +1,49 @@
+09:18:20 05/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - No connection could be made because the target machine actively refused it.)
+ ---> System.ComponentModel.Win32Exception (10061): No connection could be made because the target machine actively refused it.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10061,State:0,Class:20
+09:18:20 05/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - No connection could be made because the target machine actively refused it.)
+ ---> System.ComponentModel.Win32Exception (10061): No connection could be made because the target machine actively refused it.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10061,State:0,Class:20
+09:19:01 05/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - No connection could be made because the target machine actively refused it.)
+ ---> System.ComponentModel.Win32Exception (10061): No connection could be made because the target machine actively refused it.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10061,State:0,Class:20
+09:19:07 05/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - No connection could be made because the target machine actively refused it.)
+ ---> System.ComponentModel.Win32Exception (10061): No connection could be made because the target machine actively refused it.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10061,State:0,Class:20
+09:39:17 05/05/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147
+09:39:38 05/05/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147
+09:40:41 05/05/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147

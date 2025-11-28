@@ -1,0 +1,51 @@
+.config-page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.config-page-subtitle {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding-bottom: 0.2rem;
+}
+
+.config-page-form-item {
+    margin-bottom: 0.5rem;
+}
+
+.config-page-form-item-label {
+    font-size: 1rem;
+    color: #000000;
+}
+
+.config-page-form-item-input-text, .config-page-form-item-input-textarea, .config-page-form-item-input-number {
+    padding: 0.5rem;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+    color: #000000;
+}
+
+.config-page-form-item-input-textarea {
+    width: 100%;
+}
+
+.config-page-form-function {
+    margin: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.config-page-form-function-submit {
+    font-size: 1rem;
+    color: #ffffff;
+    padding: 0.5rem;
+    background-color: #fdcb6e;
+    border-radius: 5px;
+}

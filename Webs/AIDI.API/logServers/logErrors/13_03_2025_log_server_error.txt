@@ -1,0 +1,26 @@
+11:50:45 13/03/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 315
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147
+11:51:05 13/03/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 315
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147
+11:58:03 13/03/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 125
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 165

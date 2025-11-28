@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html>
+<html class="no-js" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>AIĐI CMS</title>
+        <base href="/" />
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200&display=swap"
+          type="text/css"
+          rel="stylesheet" />
+        <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+              type="text/css"
+              rel="stylesheet" />
+        @RenderSection("styles", required: false)
+    </head>
+    <body>
+        @RenderBody()
+        <script crossorigin type="text/javascript" lang="en" language="javascript" src="~/libs/js/react.development.js"></script>
+        <script crossorigin type="text/javascript" lang="en" language="javascript" src="/libs/js/react-dom.development.js"></script>
+        @RenderSection("scripts", required: false)
+    </body>
+</html>

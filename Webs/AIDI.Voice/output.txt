@@ -1,0 +1,11 @@
+Văn bản nhận dạng được:
+ Tôi muốn tạo lần với tư đời đi học, nói dung là học hồng cái thọt. Từ 2 giờ dự đến bố dịch dự thứ 6.
+
+Dữ liệu đã trích xuất:
+{
+  "title": "Không rõ",
+  "description": "Không rõ",
+  "start_time": null,
+  "end_time": null,
+  "raw_time_text": null
+}

@@ -1,0 +1,6 @@
+17:02:55 25/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Cannot open database "Exhibition" requested by the login. The login failed.
+Login failed for user 'sa'.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.API.Controllers.Actions.ActionController.GetList() in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Actions\ActionController.cs:line 36
+ClientConnectionId:1ca6b69c-ac1d-4cee-97e6-5c5edc571150
+Error Number:4060,State:1,Class:11

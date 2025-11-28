@@ -1,0 +1,35 @@
+# Do NOT push json credentials
+*.json
+
+# Ignore appsettings containing secrets
+**/appsettings.json
+**/appsettings.Development.json
+**/appsettings.Production.json
+
+# Ignore firebase, google, twilio, sendgrid config files
+**/*credentials*.json
+**/*firebase*.json
+**/google-credentials.json
+
+# Ignore .NET bin/obj
+bin/
+obj/
+
+# Ignore logs
+*.log
+
+# Ignore uploads
+wwwroot/uploads/
+Webs/**/wwwroot/uploads/
+
+# Ignore ffmpeg binaries
+ffmpeg/
+Webs/**/ffmpeg/
+
+# Ignore OpenCV native dlls
+runtimes/
+Webs/**/runtimes/
+
+# Ignore video files
+*.mp4
+*.mov

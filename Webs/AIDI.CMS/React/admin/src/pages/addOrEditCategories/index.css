@@ -1,0 +1,65 @@
+.add-or-edit-category-page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.add-or-edit-category-form-item {
+    margin-bottom: 0.5rem;
+}
+
+.add-or-edit-category-form-item-label {
+    font-size: 1rem;
+    color: #000000;
+}
+
+.add-or-edit-category-form-item-input-text {
+    padding: 0.5rem;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+    color: #000000;
+}
+
+.add-or-edit-category-form-item-input-number {
+    padding: 0.5rem;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+    color: #000000;
+}
+
+.add-or-edit-category-form-item-thumbnail {
+    width: 300px;
+    display: block;
+}
+
+.add-or-edit-category-form-item-choose-thumbnail {
+    font-size: 1rem;
+    color: #ffffff;
+    padding: 0.5rem;
+    background-color: #fdcb6e;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.add-or-edit-category-form-function {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 0.5rem;
+}
+
+.add-or-edit-category-form-function-submit {
+    font-size: 1rem;
+    color: #ffffff;
+    padding: 0.5rem;
+    background-color: #fdcb6e;
+    border-radius: 5px;
+}

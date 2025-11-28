@@ -1,0 +1,34 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AIDI.Model.Databases.Alerts
+{
+    [Table("Alerts")]
+    public class AlertModel
+    {
+        [Key]
+        [Required]
+        public string ID { get; set; }
+
+        public string Title { get; set; }
+
+        public string Content { get; set; } 
+
+        public string UserIDTo { get; set; }
+
+        public string UserIDFrom { get; set; }
+
+        public bool? IsRead { get; set; }
+
+        public int? Type { get; set; }  
+
+        public DateTime? CreatedDate { get; set; }
+
+        public string CreatedBy { get; set; }
+    }
+}

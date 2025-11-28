@@ -1,0 +1,63 @@
+.view-user-page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.view-user-form-item {
+    margin-bottom: 0.5rem;
+}
+
+.view-user-form-item-label {
+    font-size: 1rem;
+    color: #000000;
+}
+
+.view-user-form-item-input-number {
+    padding: 0.5rem;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+    color: #000000;
+}
+
+.view-user-form-item-thumbnail {
+    width: 300px;
+    display: block;
+}
+
+.view-user-form-item-choose-thumbnail {
+    font-size: 1rem;
+    color: #ffffff;
+    padding: 0.5rem;
+    background-color: #fdcb6e;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.view-user-form-function {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 0.5rem;
+}
+
+.view-user-form-function-block-user, .view-user-form-function-unblock-user {
+    font-size: 1rem;
+    color: #ffffff;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+.view-user-form-function-block-user {
+    background-color: #d63031;
+}
+
+.view-user-form-function-unblock-user {
+    background-color: #fdcb6e;
+}

@@ -1,0 +1,32 @@
+14:25:08 07/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'RoleName'.
+Invalid column name 'DepartmentName'.
+Invalid column name 'OrganizationName'.
+   at AIDI.Dapper.Core2Context.Insert[T](T _params) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 107
+   at AIDI.Core.Services.UserConcurrentlies.UserConcurrentlyService.Create(List`1 userConcurrentlies) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\UserConcurrentlies\UserConcurrentlyService.cs:line 58
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 886
+ClientConnectionId:3eafd800-ce32-4b92-9496-17d1161134f6
+Error Number:207,State:1,Class:16
+14:35:08 07/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'RoleName'.
+Invalid column name 'DepartmentName'.
+Invalid column name 'OrganizationName'.
+   at AIDI.Dapper.Core2Context.Insert[T](T _params) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 107
+   at AIDI.Core.Services.UserConcurrentlies.UserConcurrentlyService.Create(List`1 userConcurrentlies) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\UserConcurrentlies\UserConcurrentlyService.cs:line 58
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 886
+ClientConnectionId:835ec972-f1b8-4d59-9afc-ff7c643830a9
+Error Number:207,State:1,Class:16
+14:36:58 07/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'RoleName'.
+Invalid column name 'DepartmentName'.
+Invalid column name 'OrganizationName'.
+   at AIDI.Dapper.Core2Context.Insert[T](T _params) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 107
+   at AIDI.Core.Services.UserConcurrentlies.UserConcurrentlyService.Create(List`1 userConcurrentlies) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\UserConcurrentlies\UserConcurrentlyService.cs:line 58
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 886
+ClientConnectionId:1dc98d5b-3c82-4d6a-9050-764ff3d053e7
+Error Number:207,State:1,Class:16
+14:40:57 07/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'RoleName'.
+Invalid column name 'DepartmentName'.
+Invalid column name 'OrganizationName'.
+   at AIDI.Dapper.Core2Context.Insert[T](T _params) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 107
+   at AIDI.Core.Services.UserConcurrentlies.UserConcurrentlyService.Create(List`1 userConcurrentlies) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\UserConcurrentlies\UserConcurrentlyService.cs:line 58
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 886
+ClientConnectionId:1dc98d5b-3c82-4d6a-9050-764ff3d053e7
+Error Number:207,State:1,Class:16

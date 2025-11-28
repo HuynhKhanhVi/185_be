@@ -1,0 +1,7 @@
+SvgIcons/
+build/
+node_modules/
+public/
+React/Components/src/assets
+React/Components/src/components/icon/
+#src/pages/documentation

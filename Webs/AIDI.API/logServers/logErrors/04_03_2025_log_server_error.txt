@@ -1,0 +1,2 @@
+11:23:41 04/03/2025 -> System.NullReferenceException: Object reference not set to an instance of an object.
+   at AIDI.API.Controllers.Staffs.StaffController.GetDetail(String id) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 466

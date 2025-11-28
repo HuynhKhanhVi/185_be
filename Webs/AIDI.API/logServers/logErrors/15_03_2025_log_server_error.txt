@@ -1,0 +1,55 @@
+09:44:49 15/03/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in E:\DQV\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in E:\DQV\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in E:\DQV\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+09:46:45 15/03/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in E:\DQV\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in E:\DQV\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in E:\DQV\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+09:49:27 15/03/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in E:\DQV\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in E:\DQV\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in E:\DQV\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+09:49:46 15/03/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in E:\DQV\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in E:\DQV\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in E:\DQV\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+09:58:25 15/03/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in E:\DQV\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in E:\DQV\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 724
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in E:\DQV\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+10:07:03 15/03/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in E:\DQV\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.API.Controllers.Actions.ActionController.GetList() in E:\DQV\BE\Webs\AIDI.API\Controllers\Actions\ActionController.cs:line 36
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+10:08:31 15/03/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in E:\DQV\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in E:\DQV\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in E:\DQV\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147
+10:08:31 15/03/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in E:\DQV\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in E:\DQV\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in E:\DQV\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 147

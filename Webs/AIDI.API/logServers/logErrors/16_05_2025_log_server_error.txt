@@ -1,0 +1,59 @@
+16:40:32 16/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): String or binary data would be truncated.
+The statement has been terminated.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition& command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 2813
+   at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition& command) in /_/Dapper/SqlMapper.cs:line 572
+   at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 443
+   at AIDI.Core.Services.Users.UserService.Update(UserModel userModel) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 768
+   at AIDI.API.Controllers.Staffs.StaffController.Update(StaffUpdateJs staffUpdateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 451
+ClientConnectionId:8d476564-92de-4760-8ad8-9c459d61d492
+Error Number:8152,State:30,Class:16
+16:55:36 16/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): String or binary data would be truncated.
+The statement has been terminated.
+   at AIDI.Dapper.Core2Context.Execute(String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 136
+   at AIDI.Core.Services.Users.UserService.Create(UserModel userModel) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 734
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 1024
+ClientConnectionId:5772a281-e2c7-4387-a2c1-ca9ac8959fa0
+Error Number:8152,State:30,Class:16
+16:57:45 16/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): String or binary data would be truncated.
+The statement has been terminated.
+   at AIDI.Dapper.Core2Context.Execute(String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 136
+   at AIDI.Core.Services.Users.UserService.Create(UserModel userModel) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 734
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 1024
+ClientConnectionId:c50b3d3b-bcd1-42db-82b2-f2453ba50ffb
+Error Number:8152,State:30,Class:16
+16:58:59 16/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): String or binary data would be truncated.
+The statement has been terminated.
+   at AIDI.Dapper.Core2Context.Execute(String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 136
+   at AIDI.Core.Services.Users.UserService.Create(UserModel userModel) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 734
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 1024
+ClientConnectionId:c50b3d3b-bcd1-42db-82b2-f2453ba50ffb
+Error Number:8152,State:30,Class:16
+16:59:40 16/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): String or binary data would be truncated.
+The statement has been terminated.
+   at AIDI.Dapper.Core2Context.Execute(String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 136
+   at AIDI.Core.Services.Users.UserService.Create(UserModel userModel) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 734
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 1024
+ClientConnectionId:c50b3d3b-bcd1-42db-82b2-f2453ba50ffb
+Error Number:8152,State:30,Class:16
+17:02:27 16/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): String or binary data would be truncated.
+The statement has been terminated.
+   at AIDI.Dapper.Core2Context.Execute(String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 136
+   at AIDI.Core.Services.Users.UserService.Create(UserModel userModel) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 734
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 1022
+ClientConnectionId:b09588cb-774e-467d-85fd-01d5f8f8371a
+Error Number:8152,State:30,Class:16
+17:20:20 16/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): String or binary data would be truncated.
+The statement has been terminated.
+   at AIDI.Dapper.Core2Context.Execute(String sql, Object param) in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Dapper\Core2Context.cs:line 136
+   at AIDI.Core.Services.Users.UserService.Create(UserModel userModel) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 734
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 1022
+ClientConnectionId:1973ea20-4b60-4ee4-a27e-fb5aadbf9cec
+Error Number:8152,State:30,Class:16

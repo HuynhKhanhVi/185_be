@@ -1,0 +1,13 @@
+10:46:08 13/01/2025 -> System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+ ---> System.ComponentModel.Win32Exception (2): The system cannot find the file specified.
+   at AIDI.Dapper.Core2Context.Query[TModel](String sql, Object param) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Frameworks\AIDI.Dapper\Core2Context.cs:line 159
+   at AIDI.Core.Services.Users.UserService.GetByUserName(String userName) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Cores\AIDI.Core\Services\Users\UserService.cs:line 692
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 64
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:2,State:0,Class:20
+17:33:35 13/01/2025 -> System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'ModifiedBy'.
+   at AIDI.Dapper.Core2Context.Execute(String sql, Object param) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Frameworks\AIDI.Dapper\Core2Context.cs:line 136
+   at AIDI.Core.Services.Users.UserService.ChangePassword(String id, String passwordHash) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Cores\AIDI.Core\Services\Users\UserService.cs:line 679
+   at AIDI.API.Controllers.Users.UserController.ChangePassword(ChangePasswordJS changePasswordJS) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Webs\AIDI.API\Controllers\Users\UserController.cs:line 102
+ClientConnectionId:26b067b4-207b-4558-ba31-09cbf8ab4d59
+Error Number:207,State:1,Class:16

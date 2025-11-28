@@ -1,0 +1,104 @@
+10:31:09 15/05/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 196
+10:31:12 15/05/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 196
+10:31:57 15/05/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 148
+10:31:57 15/05/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 148
+10:31:59 15/05/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 148
+10:31:59 15/05/2025 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Thang\Trungtamtrienlam\BE\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.Authenticate(UserModel userModel, String ip, String referer) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Users\UserService.cs:line 316
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 148
+10:32:21 15/05/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 196
+10:32:24 15/05/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 196
+10:44:15 15/05/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 196
+11:48:32 15/05/2025 -> System.Data.SqlClient.SqlException (0x80131904): The number of rows provided for a FETCH clause must be greater then zero.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Dapper.SqlMapper.GridReader.ReadDeferred[T](Int32 index, Func`2 deserializer, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.GridReader.cs:line 364
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.GridReader.ReadImpl[T](Type type, Boolean buffered) in /_/Dapper/SqlMapper.GridReader.cs:line 162
+   at Dapper.SqlMapper.GridReader.Read[T](Boolean buffered) in /_/Dapper/SqlMapper.GridReader.cs:line 64
+   at AIDI.Core.Services.Fields.TaskService.GetList(TaskLoad taskLoad) in D:\Thang\Trungtamtrienlam\BE\Cores\AIDI.Core\Services\Tasks\TaskService.cs:line 160
+   at AIDI.API.Controllers.Tasks.TaskController.GetList(TaskLoad taskLoad) in D:\Thang\Trungtamtrienlam\BE\Webs\AIDI.API\Controllers\Tasks\TaskController.cs:line 89
+ClientConnectionId:e5f62cfb-3d2a-4faa-9149-52cb940aa12f
+Error Number:10744,State:1,Class:15

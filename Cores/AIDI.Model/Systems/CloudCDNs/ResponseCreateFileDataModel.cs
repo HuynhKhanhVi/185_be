@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AIDI.Model.Systems.CloudCDNs
+{
+    public class ResponseCreateFileDataModel
+    {
+        public string Name { get; set; }
+
+        public string Path { get; set; }
+    }
+}

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>E:\Workings\Freelancers\Story\Public\API</_PublishTargetUrl>
+    <History>True|2024-03-08T17:59:42.0956798Z;True|2024-02-21T20:53:57.4587134+07:00;True|2024-02-20T20:00:16.0271326+07:00;True|2024-02-18T20:58:05.9919855+07:00;True|2024-02-12T15:37:36.9978610+07:00;True|2024-02-05T16:31:41.9217895+07:00;True|2024-02-05T16:28:59.0602901+07:00;True|2024-02-05T16:25:50.4983391+07:00;True|2024-01-31T21:20:06.2869323+07:00;True|2024-01-30T23:54:10.0113191+07:00;True|2024-01-30T23:53:49.9157183+07:00;True|2024-01-28T13:02:19.8287984+07:00;True|2024-01-28T12:23:33.7297736+07:00;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

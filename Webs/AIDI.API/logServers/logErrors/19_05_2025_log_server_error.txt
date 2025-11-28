@@ -1,0 +1,12 @@
+13:52:31 19/05/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Workings\Companies\Projects\185_v2\Sources\BE\CMS\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Workings\Companies\Projects\185_v2\Sources\BE\CMS\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 196

@@ -1,0 +1,32 @@
+15:51:45 10/04/2024 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.GetCacheBlock(String userId) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Services\Users\UserService.cs:line 458
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 98
+15:53:02 10/04/2024 -> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). Error connecting right now. To allow this multiplexer to continue retrying until it's able to connect, use abortConnect=false in your connection string or AbortOnConnectFail=false; in your code.
+   at StackExchange.Redis.ConnectionMultiplexer.ConnectImpl(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1163
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(ConfigurationOptions configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1032
+   at StackExchange.Redis.ConnectionMultiplexer.Connect(String configuration, TextWriter log) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 1015
+   at AIDI.Redis.RedisDictionary..ctor() in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Frameworks\AIDI.Redis\RedisDictionary.cs:line 23
+   at AIDI.Core.Services.Users.UserService.GetCacheBlock(String userId) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Services\Users\UserService.cs:line 458
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 98
+15:55:04 10/04/2024 -> System.NullReferenceException: Object reference not set to an instance of an object.
+   at AIDI.Core.Services.Users.UserService.GetCacheBlock(String userId) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Services\Users\UserService.cs:line 464
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 98
+15:55:12 10/04/2024 -> System.NullReferenceException: Object reference not set to an instance of an object.
+   at AIDI.Core.Services.Users.UserService.GetCacheBlock(String userId) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Services\Users\UserService.cs:line 464
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 98
+15:58:42 10/04/2024 -> System.NullReferenceException: Object reference not set to an instance of an object.
+   at AIDI.Core.Configurations.SiteKeyConfig.get_UrlAppMobile() in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Configurations\SiteKeyConfig.cs:line 21
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 127
+15:59:19 10/04/2024 -> System.NullReferenceException: Object reference not set to an instance of an object.
+   at AIDI.Core.Configurations.SiteKeyConfig.get_UrlAppMobile() in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Configurations\SiteKeyConfig.cs:line 21
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 127
+16:01:08 10/04/2024 -> System.NullReferenceException: Object reference not set to an instance of an object.
+   at AIDI.Core.Configurations.SiteKeyConfig.get_UrlAppMobile() in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Configurations\SiteKeyConfig.cs:line 21
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 127
+16:01:14 10/04/2024 -> System.NullReferenceException: Object reference not set to an instance of an object.
+   at AIDI.Core.Configurations.SiteKeyConfig.get_UrlAppMobile() in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Cores\AIDI.Core\Configurations\SiteKeyConfig.cs:line 21
+   at AIDI.API.Controllers.Auths.AuthController.SignIn(SignInJS signInJS) in D:\Workings\Companies\Projects\SoVanHoa\Sources\BE\API\Webs\AIDI.API\Controllers\Auths\AuthController.cs:line 127

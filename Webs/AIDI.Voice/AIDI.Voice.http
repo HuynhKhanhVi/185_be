@@ -1,0 +1,6 @@
+@AIDI.Voice_HostAddress = http://localhost:5186
+
+GET {{AIDI.Voice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

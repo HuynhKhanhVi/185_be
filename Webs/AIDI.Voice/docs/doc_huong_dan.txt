@@ -1,0 +1,9 @@
+﻿1 cài pyhton (tự động cài path) (https://www.python.org/downloads/)
+2 cài ffmpeg (https://www.gyan.dev/ffmpeg/builds/) : giải nén và cài env trỏ đến file exe
+3 cài các thư viện
+pip install regex
+pip install dateparser
+pip install SpeechRecognition
+4 Chỉnh app setting trên server
+"PathPython": "C:\\Users\\Admin\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+"PathFFmpegVoice": ";C:\ffmpeg\bin", (nhớ chỉnh \\)

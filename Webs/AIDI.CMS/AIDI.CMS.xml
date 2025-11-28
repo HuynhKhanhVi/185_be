@@ -1,0 +1,208 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AIDI.CMS</name>
+    </assembly>
+    <members>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.GetConfig(System.String)">
+            <summary>
+            1.19.1 load thông số - Thanh toán
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.UpdateConfig(AIDI.Model.ConfigSystem.Configs)">
+            <summary>
+            1.19.1 - update các thông số - Thanh toán
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.GetProvince">
+            <summary>
+            1.19.2 - danh sách tỉnh thành
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.UpdateProvince(AIDI.Model.ConfigSystem.LsProvinceJs)">
+            <summary>
+            cập nhật tỉnh thành
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.GetTemplate">
+            <summary>
+            mẫu tin nhắn
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.UpdateTemplate(AIDI.Model.Templates)">
+            <summary>
+            cập nhật mẫu tin nhắn
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.GetListRank(System.Int32)">
+            <summary>
+            danh sách xếp hạng
+            </summary>
+            <param name="page"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.CreateRank(AIDI.Model.RankJs)">
+            <summary>
+            thêm xếp hạng
+            </summary>
+            <param name="page"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.ConfigSystem.ConfigController.UpdateRank(AIDI.Model.RankJs)">
+            <summary>
+            sửa xếp hạng
+            </summary>
+            <param name="page"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AIDI.CMS.Controllers.AllegationReasonController">
+            <summary>
+            1.01 - lý do tố cáo
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Report.RevenueController.GetAll(AIDI.Define.Constants.Data.REPORTS,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            1.19.1 Dữ Liệu Báo Cáo Doanh Thu
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Report.StatisticalController.GetAllCustomer">
+            <summary>
+            1.19.1 Dữ Liệu Thống Kê Khách Hàng
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Report.StatisticalController.GetAllTrip(System.Int32,System.Int32)">
+            <summary>
+            1.19.1 Dữ Liệu Thống Kê Chuyến Đi
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Report.StatisticalController.GetAllPackage">
+            <summary>
+            1.19.1 Dữ Liệu Thống Kê Gói Cước
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Trade.TradeController.GetByCus(System.String,System.Int32)">
+            <summary>
+            1.10.2 xem lịch sử khách hàng
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Trade.TradeController.GetLog(AIDI.Model.js.SearchHaveDateModel)">
+            <summary>
+            1.14.1 danh sách giao dịch
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.Get(System.String)">
+            <summary>
+            1.10.2 xem - thông tin chung
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAll(System.Nullable{System.Byte},System.Nullable{System.Byte},System.Int32,System.Int32)">
+            <summary>
+            1.10.1 danh sách
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAllNew(System.Int32,System.Int32,System.String)">
+            <summary>
+            1.10.1 Danh Sách Chưa Duyệt
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAllNotYetConfirm(System.Int32,System.Int32,System.String)">
+            <summary>
+            1.10.1 Danh Sách Yêu cầu Duyệt
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAllNotYetVerify(System.Int32,System.Int32,System.String)">
+            <summary>
+            1.10.1 Danh Sách Yêu Cầu Xác Thực
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAllConfirm(System.Int32,System.Int32,System.String)">
+            <summary>
+            1.10.1 Danh Sách Đã Duyệt
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAllVerify(System.Int32,System.Int32,System.String)">
+            <summary>
+            1.10.1 Danh Sách Đã Xác Thực
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAllNotConfirm(System.Int32,System.Int32,System.String)">
+            <summary>
+            1.10.1 Danh Sách Không Duyệt
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAllNotVerify(System.Int32,System.Int32,System.String)">
+            <summary>
+            1.10.1 Danh Sách Không Xác Thực
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetConfirm(System.String)">
+            <summary>
+            1.10.3 -chi tiết xác thực thông tin khách hàng
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.Confirm(System.String)">
+            <summary>
+            1.10.3 - DUYỆT xác thực thogn6 tin khách hàng
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.UnConfirm(System.String,System.String)">
+            <summary>
+            1.10.3 - KHÔNG DUYỆT xác thực thông tin khách hàng
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetAccept(System.String)">
+            <summary>
+            1.10.4 -chi tiết duyệt
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.Accept(System.String)">
+            <summary>
+            1.10.4 - DUYỆT xác thực thogn6 tin khách hàng
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.UnAccept(System.String,System.String)">
+            <summary>
+            1.10.4 - KHÔNG DUYỆT xác thực thông tin khách hàng
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.GetListComplain(System.Nullable{System.Byte},System.Int32,System.Int32)">
+            <summary>
+            danh sách tố cáo người dùng
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.Users.CustomerController.UnConfirmComplain(AIDI.Model.js.Customers.UnComfirmComplainUserJs)">
+            <summary>
+            không duyệt tố cáo người dùng
+            </summary>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.RolePerminssionController.GetPermissonByRole(System.String)">
+            <summary>
+            id is RoleID
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AIDI.CMS.Controllers.RolePerminssionController.GetPermissonGridView(System.String)">
+            <summary>
+            get full Permission grid view
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,35 @@
+15:04:37 01/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Violation of PRIMARY KEY constraint 'PK_UserConcurrentlies_ID'. Cannot insert duplicate key in object 'dbo.UserConcurrentlies'. The duplicate key value is (ff21f6eb-9334-498e-8cde-40498aa5ce5f).
+The statement has been terminated.
+   at AIDI.Dapper.Core2Context.Insert[T](T _params) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Frameworks\AIDI.Dapper\Core2Context.cs:line 107
+   at AIDI.Core.Services.UserConcurrentlies.UserConcurrentlyService.Create(List`1 userConcurrentlies) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Cores\AIDI.Core\Services\UserConcurrentlies\UserConcurrentlyService.cs:line 58
+   at AIDI.API.Controllers.Staffs.StaffController.Create(StaffCreateJs staffCreateJs) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Webs\AIDI.API\Controllers\Staffs\StaffController.cs:line 882
+ClientConnectionId:04619090-db1d-46d9-b65f-f708526f2bf8
+Error Number:2627,State:1,Class:14
+16:55:02 01/04/2025 -> System.Data.DataException: Error parsing column 0 ((Unnamed Column)=<null>)
+ ---> System.InvalidCastException: Null object cannot be converted to a value type.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Dapper.SqlMapper.GetValue[T](IDataReader reader, Type effectiveType, Object val) in /_/Dapper/SqlMapper.cs:line 1254
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3665
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1103
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FileService.GetList(Int32 page, Int32 pageSize, String folderId, String keyword, String userId) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Cores\AIDI.Core\Services\Files\FileService.cs:line 139
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 195
+16:55:37 01/04/2025 -> System.Data.SqlClient.SqlException (0x80131904): Maximum stored procedure, function, trigger, or view nesting level exceeded (limit 32).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at System.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at System.Data.SqlClient.SqlDataReader.Read()
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1100
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 725
+   at AIDI.Core.Services.Folders.FolderService.GetList(Int32 page, Int32 pageSize, String parentId, String keyword, Int32 type, Int32 typeShare, String userId) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Cores\AIDI.Core\Services\Folders\FolderService.cs:line 198
+   at AIDI.API.Controllers.Wards.FolderController.GetList(Int32 type, Int32 page, Int32 pageSize, Int32 typeShare, String parentId, String keyword) in D:\Workings\Companies\Projects\TrungTamTrienLam\Sources\BE\APICMS\Webs\AIDI.API\Controllers\Folders\FolderController.cs:line 193
+ClientConnectionId:8d509290-cd8e-4ef3-9634-ade57a954a01
+Error Number:217,State:1,Class:16

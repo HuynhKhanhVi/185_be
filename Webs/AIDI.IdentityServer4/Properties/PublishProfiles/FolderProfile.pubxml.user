@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\PhongSn\Desktop\Workings\Freelancers\Teams\AiDi\Public\IdentityServer\28_11_2021_13_03_00</_PublishTargetUrl>
+    <History>True|2021-12-02T12:52:38.7409468Z;True|2021-11-28T13:06:12.2352609+07:00;True|2021-11-25T21:14:59.6903381+07:00;</History>
+  </PropertyGroup>
+</Project>
